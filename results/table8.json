@@ -1,0 +1,1852 @@
+{
+  "102343992": {
+    "p0_low": {
+      "measured": 16.4,
+      "e_first": 0.0826,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.277,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.3082,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 16.6,
+      "e_first": 0.1352,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.2894,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.3094,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 20.2,
+      "e_first": 0.2002,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.3016,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.3094,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "102815859": {
+    "p0_low": {
+      "measured": 25.0,
+      "e_first": 0.2836,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": true
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.4064,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.4412,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 25.0,
+      "e_first": 0.2952,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": true
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.385,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.4594,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 25.0,
+      "e_first": 0.3434,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": true
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.384,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.4912,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "103997478_171030525": {
+    "p0_low": {
+      "measured": 2.2,
+      "e_first": 0.0,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 19.6,
+      "e_first": 0.2886,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": false
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.3376,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 2.2,
+      "e_first": 0.0,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 19.6,
+      "e_first": 0.3006,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": false
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.342,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 9.2,
+      "e_first": 0.0972,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.339,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.3188,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "103997562_171030642": {
+    "p0_low": {
+      "measured": 11.8,
+      "e_first": 0.0784,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 18.4,
+      "e_first": 0.2942,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": false
+    },
+    "p0_high": {
+      "measured": 17.6,
+      "e_first": 0.3534,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": false
+    },
+    "p10_low": {
+      "measured": 17.0,
+      "e_first": 0.1096,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 20.8,
+      "e_first": 0.3438,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": false
+    },
+    "p10_high": {
+      "measured": 17.6,
+      "e_first": 0.3504,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": false
+    },
+    "p25_low": {
+      "measured": 18.4,
+      "e_first": 0.3076,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 16.0,
+      "e_first": 0.1458,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": false
+    },
+    "p25_high": {
+      "measured": 17.6,
+      "e_first": 0.3046,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": false
+    }
+  },
+  "103997586_171030666": {
+    "p0_low": {
+      "measured": 16.0,
+      "e_first": 0.2546,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 24.8,
+      "e_first": 0.558,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": false
+    },
+    "p0_high": {
+      "measured": 21.6,
+      "e_first": 0.4986,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": false
+    },
+    "p10_low": {
+      "measured": 16.0,
+      "e_first": 0.2532,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.6784,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 21.6,
+      "e_first": 0.5268,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": false
+    },
+    "p25_low": {
+      "measured": 20.2,
+      "e_first": 0.4452,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 24.6,
+      "e_first": 0.5156,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": false
+    },
+    "p25_high": {
+      "measured": 21.6,
+      "e_first": 0.5286,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": false
+    }
+  },
+  "103997718_171030855": {
+    "p0_low": {
+      "measured": 25.0,
+      "e_first": 0.364,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": true
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.4998,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.563,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 25.0,
+      "e_first": 0.407,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": true
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.529,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.5616,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 25.0,
+      "e_first": 0.439,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": true
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.539,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.5568,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "105515175_173104107": {
+    "p0_low": {
+      "measured": 25.0,
+      "e_first": 0.3664,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": true
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.4538,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.475,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 25.0,
+      "e_first": 0.387,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": true
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.463,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.4748,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 25.0,
+      "e_first": 0.4082,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": true
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.4668,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.4796,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "105515211_173104185": {
+    "p0_low": {
+      "measured": 25.0,
+      "e_first": 0.2392,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": true
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.3786,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.4614,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 25.0,
+      "e_first": 0.2748,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": true
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.444,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.4816,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 25.0,
+      "e_first": 0.308,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": true
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.4842,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.4836,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "105515286_173104287": {
+    "p0_low": {
+      "measured": 25.0,
+      "e_first": 0.2904,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": true
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.4308,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.4904,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 25.0,
+      "e_first": 0.3242,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": true
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.4514,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.5006,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 25.0,
+      "e_first": 0.3574,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": true
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.4672,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.5032,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "106366353_174226695": {
+    "p0_low": {
+      "measured": 22.0,
+      "e_first": 0.1848,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.3926,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.4282,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 25.0,
+      "e_first": 0.2782,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": true
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.405,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.4378,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 25.0,
+      "e_first": 0.3436,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": true
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.4006,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.4546,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "106878858_174886965": {
+    "p0_low": {
+      "measured": 20.4,
+      "e_first": 0.3342,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.5308,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.5694,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 25.0,
+      "e_first": 0.4392,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": true
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.5348,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.5698,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 25.0,
+      "e_first": 0.4526,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": true
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.5558,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.5748,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "106878915_174887025": {
+    "p0_low": {
+      "measured": 1.6,
+      "e_first": 0.0042,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 11.2,
+      "e_first": 0.1244,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": false
+    },
+    "p0_high": {
+      "measured": 15.4,
+      "e_first": 0.2216,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": false
+    },
+    "p10_low": {
+      "measured": 2.0,
+      "e_first": 0.0042,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 9.6,
+      "e_first": 0.1284,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": false
+    },
+    "p10_high": {
+      "measured": 13.2,
+      "e_first": 0.2222,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": false
+    },
+    "p25_low": {
+      "measured": 3.8,
+      "e_first": 0.0046,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 13.6,
+      "e_first": 0.207,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": false
+    },
+    "p25_high": {
+      "measured": 21.2,
+      "e_first": 0.2638,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": false
+    }
+  },
+  "106878960_174887073": {
+    "p0_low": {
+      "measured": 1.8,
+      "e_first": 0.0056,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 9.8,
+      "e_first": 0.0252,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": false
+    },
+    "p0_high": {
+      "measured": 16.6,
+      "e_first": 0.2372,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": false
+    },
+    "p10_low": {
+      "measured": 3.8,
+      "e_first": 0.0,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 12.4,
+      "e_first": 0.1056,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": false
+    },
+    "p10_high": {
+      "measured": 20.4,
+      "e_first": 0.3006,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": false
+    },
+    "p25_low": {
+      "measured": 7.8,
+      "e_first": 0.017,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 12.4,
+      "e_first": 0.102,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": false
+    },
+    "p25_high": {
+      "measured": 20.4,
+      "e_first": 0.3014,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": false
+    }
+  },
+  "106879005_174887124": {
+    "p0_low": {
+      "measured": 25.0,
+      "e_first": 0.3238,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": true
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.4116,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.4276,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 25.0,
+      "e_first": 0.3264,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": true
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.4044,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.4288,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 25.0,
+      "e_first": 0.3232,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": true
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.4294,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.425,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "106879044_174887172": {
+    "p0_low": {
+      "measured": 5.8,
+      "e_first": 0.0026,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 13.2,
+      "e_first": 0.0696,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": false
+    },
+    "p0_high": {
+      "measured": 13.8,
+      "e_first": 0.087,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": false
+    },
+    "p10_low": {
+      "measured": 5.8,
+      "e_first": 0.0026,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 13.2,
+      "e_first": 0.071,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": false
+    },
+    "p10_high": {
+      "measured": 14.0,
+      "e_first": 0.0874,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": false
+    },
+    "p25_low": {
+      "measured": 12.0,
+      "e_first": 0.0604,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 13.8,
+      "e_first": 0.0698,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": false
+    },
+    "p25_high": {
+      "measured": 14.0,
+      "e_first": 0.0882,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": false
+    }
+  },
+  "106879080_174887211": {
+    "p0_low": {
+      "measured": 5.6,
+      "e_first": 0.0146,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.4488,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.5074,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 11.6,
+      "e_first": 0.0532,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.4406,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.5124,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 15.6,
+      "e_first": 0.2404,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.433,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.493,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "107734080_175999881": {
+    "p0_low": {
+      "measured": 15.0,
+      "e_first": 0.0904,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.3406,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.361,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 18.8,
+      "e_first": 0.0884,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.355,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.3686,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 20.4,
+      "e_first": 0.1306,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.3756,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.38,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "107734158_175999998": {
+    "p0_low": {
+      "measured": 6.6,
+      "e_first": 0.05,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 18.0,
+      "e_first": 0.2188,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": false
+    },
+    "p0_high": {
+      "measured": 22.0,
+      "e_first": 0.5014,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": false
+    },
+    "p10_low": {
+      "measured": 7.0,
+      "e_first": 0.0524,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 18.0,
+      "e_first": 0.228,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": false
+    },
+    "p10_high": {
+      "measured": 22.0,
+      "e_first": 0.5038,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": false
+    },
+    "p25_low": {
+      "measured": 13.8,
+      "e_first": 0.0744,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 17.6,
+      "e_first": 0.2746,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": false
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.5312,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "107734176_176000019": {
+    "p0_low": {
+      "measured": 8.6,
+      "e_first": 0.0,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 14.2,
+      "e_first": 0.082,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": false
+    },
+    "p0_high": {
+      "measured": 11.4,
+      "e_first": 0.0376,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": false
+    },
+    "p10_low": {
+      "measured": 10.6,
+      "e_first": 0.0,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 14.2,
+      "e_first": 0.0644,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": false
+    },
+    "p10_high": {
+      "measured": 10.0,
+      "e_first": 0.0426,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": false
+    },
+    "p25_low": {
+      "measured": 12.6,
+      "e_first": 0.0214,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 15.6,
+      "e_first": 0.2446,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": false
+    },
+    "p25_high": {
+      "measured": 9.6,
+      "e_first": 0.0426,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": false
+    }
+  },
+  "108294465_176709960": {
+    "p0_low": {
+      "measured": 8.6,
+      "e_first": 0.017,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 15.8,
+      "e_first": 0.087,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": false
+    },
+    "p0_high": {
+      "measured": 14.6,
+      "e_first": 0.1988,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": false
+    },
+    "p10_low": {
+      "measured": 11.6,
+      "e_first": 0.0176,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 18.0,
+      "e_first": 0.181,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": false
+    },
+    "p10_high": {
+      "measured": 14.6,
+      "e_first": 0.2244,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": false
+    },
+    "p25_low": {
+      "measured": 11.8,
+      "e_first": 0.086,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 13.6,
+      "e_first": 0.1044,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": false
+    },
+    "p25_high": {
+      "measured": 14.6,
+      "e_first": 0.2296,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": false
+    }
+  },
+  "108294624_176710203": {
+    "p0_low": {
+      "measured": 15.4,
+      "e_first": 0.2702,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 20.2,
+      "e_first": 0.5666,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": false
+    },
+    "p0_high": {
+      "measured": 20.6,
+      "e_first": 0.745,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": false
+    },
+    "p10_low": {
+      "measured": 15.4,
+      "e_first": 0.282,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 20.2,
+      "e_first": 0.566,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": false
+    },
+    "p10_high": {
+      "measured": 20.6,
+      "e_first": 0.7372,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": false
+    },
+    "p25_low": {
+      "measured": 17.4,
+      "e_first": 0.4404,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 20.6,
+      "e_first": 0.795,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": false
+    },
+    "p25_high": {
+      "measured": 19.4,
+      "e_first": 0.5994,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": false
+    }
+  },
+  "108294816_176710461": {
+    "p0_low": {
+      "measured": 25.0,
+      "e_first": 0.3592,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": true
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.403,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.4514,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 25.0,
+      "e_first": 0.3734,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": true
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.414,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.4496,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 25.0,
+      "e_first": 0.4164,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": true
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.4264,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.459,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "108736611_177263226": {
+    "p0_low": {
+      "measured": 25.0,
+      "e_first": 0.3156,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": true
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.4148,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.4652,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 25.0,
+      "e_first": 0.3302,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": true
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.4262,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.4888,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 23.4,
+      "e_first": 0.3246,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.4536,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.4926,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  },
+  "108736722_177263382": {
+    "p0_low": {
+      "measured": 15.6,
+      "e_first": 0.1798,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": false
+    },
+    "p0_mid": {
+      "measured": 20.2,
+      "e_first": 0.3332,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": false
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.6108,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 18.4,
+      "e_first": 0.2128,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": false
+    },
+    "p10_mid": {
+      "measured": 20.2,
+      "e_first": 0.3388,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": false
+    },
+    "p10_high": {
+      "measured": 24.8,
+      "e_first": 0.536,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": false
+    },
+    "p25_low": {
+      "measured": 20.2,
+      "e_first": 0.3072,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": false
+    },
+    "p25_mid": {
+      "measured": 20.4,
+      "e_first": 0.3752,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": false
+    },
+    "p25_high": {
+      "measured": 24.8,
+      "e_first": 0.5868,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": false
+    }
+  },
+  "108736884_177263634": {
+    "p0_low": {
+      "measured": 25.0,
+      "e_first": 0.264,
+      "theory_bound": 0.6613,
+      "theory_rounds": 1.0,
+      "rho": 0.7732,
+      "censored": true
+    },
+    "p0_mid": {
+      "measured": 25.0,
+      "e_first": 0.3792,
+      "theory_bound": 1.1922,
+      "theory_rounds": 1.8,
+      "rho": 0.7458,
+      "censored": true
+    },
+    "p0_high": {
+      "measured": 25.0,
+      "e_first": 0.4252,
+      "theory_bound": 1.9521,
+      "theory_rounds": 2.95,
+      "rho": 0.6926,
+      "censored": true
+    },
+    "p10_low": {
+      "measured": 25.0,
+      "e_first": 0.2894,
+      "theory_bound": 1.0677,
+      "theory_rounds": 1.61,
+      "rho": 0.7634,
+      "censored": true
+    },
+    "p10_mid": {
+      "measured": 25.0,
+      "e_first": 0.3952,
+      "theory_bound": 1.563,
+      "theory_rounds": 2.36,
+      "rho": 0.7387,
+      "censored": true
+    },
+    "p10_high": {
+      "measured": 25.0,
+      "e_first": 0.441,
+      "theory_bound": 2.2982,
+      "theory_rounds": 3.48,
+      "rho": 0.6908,
+      "censored": true
+    },
+    "p25_low": {
+      "measured": 25.0,
+      "e_first": 0.315,
+      "theory_bound": 1.6179,
+      "theory_rounds": 2.45,
+      "rho": 0.7487,
+      "censored": true
+    },
+    "p25_mid": {
+      "measured": 25.0,
+      "e_first": 0.405,
+      "theory_bound": 2.0831,
+      "theory_rounds": 3.15,
+      "rho": 0.728,
+      "censored": true
+    },
+    "p25_high": {
+      "measured": 25.0,
+      "e_first": 0.4528,
+      "theory_bound": 2.8098,
+      "theory_rounds": 4.25,
+      "rho": 0.688,
+      "censored": true
+    }
+  }
+}

@@ -1,0 +1,147 @@
+%% ===== 投稿正文 =====
+% ==== 论文 B · §III. Preliminaries and Problem Formulation ====
+% 目标：把"语义决定分区结构"从直觉变成**可优化的数学对象**。
+% 本节公式 (1)–(7)；§IV 复用这些定义，§V 引入 (8)–(10) 理论项。
+% 关键物理对象：开放词汇信念图 $b(v)$ 是**多峰、非高斯**的（III-B 实证声明）。
+% ---
+% ==== III-A. Environment Model ==== (\subsection 由下文 latex 块给出)
+\section{Preliminaries and Problem Formulation}
+
+\subsection{Environment Model}
+
+We model the workspace as a graph $G=(V,E)$ over a metric grid: each node
+$v\in V$ carries a traversal cost $c(v)$ and each edge $e\in E$ a crossing
+cost $c_{cross}(e)$. A UAV node can overfly obstacles but has short endurance;
+a UGV node is constrained by width, slope, and roughness but has longer
+endurance. The team is one UAV and $N_g$ UGVs.
+% **中文要点**：环境模型用图 $G=(V,E)$ 而非纯栅格，是为了让"结构连通性约束"（III-C）和"联盟博弈"（IV-D）都能在图上自然表达。UAV/UGV 能力差异（续航/可通行性）是后续效用函数的硬约束来源。
+% ---
+% ==== III-B. Open-Vocabulary Semantic Belief Map ==== (\subsection 由下文 latex 块给出)
+\subsection{Open-Vocabulary Semantic Belief Map}
+
+Given a language instruction $\ell$ and an open-vocabulary detector
+(Grounding-DINO / OWL-ViT), each node $v$ carries a belief score
+\begin{equation}
+  b(v) = \sigma\!\Big(\frac{s_\ell(v) - \mu_s}{\eta_s}\Big),
+  \label{eq:belief}
+\end{equation}
+where $s_\ell(v)$ is the detector score for instruction $\ell$ at $v$,
+$\mu_s,\eta_s$ are dataset statistics, and $\sigma(\cdot)$ is the logistic
+function. \textbf{We explicitly state that $b(\cdot)$ is multi-modal and
+non-Gaussian.} Here multi-modal refers to the \emph{spatial} structure of the
+belief field: distinct targets form spatially separated peaks that
+morphological filtering cannot merge (Section~VI-A reports the per-scene
+mode count), and the peak locations move when the instruction changes. It
+does not refer to the marginal distribution of the scalar score $s$: the
+pooled noise distribution of $s$ alone is unimodal and heavy-tailed, a fact
+we report honestly in the calibration statistics.
+% **中文要点**：
+% - (1) 信念图 $b(v)$ 是全文的物理对象。归一化用 logistic 而非 softmax，因为"价值"是连续场而非互斥类别。
+% - **"multi-modal, non-Gaussian" 必须在 III-B 显式声明并承诺实证**（VI-A 给逐场景模态数）。这是全文立论的物理基础——若信念图是单峰高斯的，本文"峰即分区"的机制就站不住。DIFF-IPPO 原文也指出此设定未被充分探索，引用作 gap。
+% - **口径红线（12-16 审计）**：multi-modal 只指**空间场 $b(v)$ 的多个峰**（按题目标签计数，VI-A 报逐场景峰数）；**不要**拿标量 $s$ 的直方图/全局 KDE 当多峰证据——$s$ 的全局分布是**单峰、重尾**（modes=1，KDE 主峰在 0.03 + s=1 边界尖峰），审计已定。VI-A 必须写清"按场景/按类数峰"的口径。
+% - $s_\ell(v)$ 由**真实数据统计**得到（$\mu_s,\eta_s$ 来自 V2U4Real），不是假设分布——对应 R2"语义输入来自真实数据"。（原写的 AGC-Drive / GA3T 经核实数据不可得：AGC-Drive 未公开、GA3T 空中平台无 3D 激光，已统一替换为 V2U4Real；与论文 A 局限 A15 一致）
+% ---
+% ==== III-C. Structural Bottleneck Definition ==== (\subsection 由下文 latex 块给出)
+\subsection{Structural Bottleneck Definition}
+
+For an edge $e\in E$ we define the bottleneck ratio
+\begin{equation}
+  R_e = \frac{c_{cross}(e)}{\bar c_{intra}},
+  \label{eq:bottleneck}
+\end{equation}
+where $\bar c_{intra}$ is the mean intra-region crossing cost. The UGV
+passability is a hard constraint $\chi(e)\in\{0,1\}$. When $R_e$ exceeds a
+threshold $R_{th}$, crossing $e$ is treated as a discrete event with its own
+allocation cost (Section~IV-C).
+% **中文要点**：
+% - (4) 瓶颈比 $R_e$ 是 B-Ⅱ 的定量核心。它不是"距离"，而是"相对通行代价的跳变比"——坡道/窄口处 $R_e$ 大，开阔处 $R_e\approx 1$。
+% - $\chi(e)$ 是 UGV 硬约束（过不去就是 0），与 UAV 可飞越形成非对称——这是受限空间分区与开放空间的根本区别，也是 ¶3 第二要素的数学表达。
+% ---
+% ==== III-D. Perturbation Model ==== (\subsection 由下文 latex 块给出)
+\subsection{Perturbation Model}
+
+Two perturbations act on the belief and the allocation.
+\emph{(i) Communication:} packet-loss rate $p$ makes information stale by
+$\Delta t(p)$.
+\emph{(ii) Semantic:} the confidence of the belief at $v$ is corrupted by
+noise with standard deviation $\sigma(v)$, whose \emph{distribution is
+estimated from real data} (distance / occlusion / illumination groups on
+V2U4Real), \emph{not} assumed Gaussian. The two couple: as packets
+are lost, the belief at a remote node becomes staler, amplifying its
+confidence noise,
+\begin{equation}
+  \tilde\sigma(t) = \sigma \cdot \big(1 + \kappa\,\Delta t(p)\big).
+  \label{eq:stale}
+\end{equation}
+% **中文要点**：
+% - (7) 陈旧度放大 $\tilde\sigma = \sigma(1+\kappa\Delta t(p))$ 是"耦合"的数学表达——通信丢包 → 语义信息陈旧 → 陈旧放大置信度噪声。这是 B-Ⅲ（联合扰动收敛性）的物理来源。
+% - **$\sigma$ 的分布由真实数据统计，非假设高斯**——这是 R2 应对的关键，也是与 RP13_08（只通信、假设通信模型）的根本区别。若假设高斯，审稿人一句"你的噪声模型和 RP13_08 有何不同"就难答；用真实数据分布则无此忧。
+% ---
+% ==== III-E. Optimization Objective ==== (\subsection 由下文 latex 块给出)
+\subsection{Optimization Objective}
+
+A partition $\Pi=\{\mathcal{R}_1,\dots,\mathcal{R}_K\}$ assigns each region to
+a robot or coalition. We seek
+\begin{equation}
+  \max_{\Pi}\;
+  \sum_k \mathcal{V}(\mathcal{R}_k)
+  - \alpha \sum_{e\in\partial\Pi} c_{cross}(e)
+  - \beta\,\mathcal{C}_{comm}(\Pi),
+  \label{eq:objB}
+\end{equation}
+where $\mathcal{V}(\mathcal{R}_k)$ is the semantic value of region
+$\mathcal{R}_k$ (the mass of the belief modes it contains), $\partial\Pi$ is
+the set of cross-partition edges, and $\mathcal{C}_{comm}$ is the
+communication cost of the allocation.
+% **中文要点**：
+% - (5) 分区目标里 $\mathcal{V}(\mathcal{R}_k)$ 是**峰质量积分**（不是几何面积、不是预设标量）——这是"语义决定结构"的优化形式。换语言指令 → 峰变 → $\mathcal{V}$ 变 → 最优分区变，这正是 R1 要证明的。
+% - 后两项是约束：跨瓶颈代价（B-Ⅱ）+ 通信代价（B-Ⅲ）。三者并列，结构清晰。
+% ---
+% ==== 假设与不适用情形（必须显式写出） ====
+\textbf{A1 (Detector availability).} An open-vocabulary detector runs on at
+least one platform; its confidence is imperfect but statistically
+characterized on real data. \textbf{A2 (Connectivity).} The graph $G$ is
+connected; isolated components are handled by the UAV relay (future work).
+\textbf{A3 (Bounded perturbation).} $p<p_{\max}$ and $\sigma<\sigma_{\max}$
+(Section~V). \textbf{Out of scope.} We do not model adversarial
+communication, we do not learn the detector, and we assume the belief map is
+built from real or real-derived perception (a cross-view association
+confidence is supplied by a companion study).
+% **中文要点**：A3 的"有界扰动"假设是 §V 收敛性证明的前提，必须与 Theorem 1 的 $(p_{\max},\sigma_{\max})$ 呼应。A3 末尾声明"companion Paper A supplies the cross-view association confidence"——这是两篇唯一共享接口的正式声明（R8 应对）。
+% Table~III. Notation.
+% ---- Markdown 表格 -> tabular（caption/label 由锚点注入：tab:II）----
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{Notation: symbols used in Sections III--V; equation numbers follow the body numbering.}
+\label{tab:III}
+\begin{tabular}{ll}
+\toprule
+Symbol & Meaning \\
+\midrule
+$G=(V,E)$, $v\in V$ & workspace graph (metric grid); node \\
+$c(v)$, $c_{cross}(e)$ & node traversal cost; edge crossing cost \\
+$b(v)$ & open-vocabulary semantic belief at node $v$ (Eq.~\ref{eq:belief}) \\
+$s_\ell(v)$, $\mu_s$, $\eta_s$ & detector score for instruction $\ell$; dataset statistics \\
+$R_e$ & bottleneck ratio $c_{cross}(e)/\bar c_{intra}$ (Eq.~\ref{eq:bottleneck}) \\
+$\chi(e)$ & UGV passability, $\chi(e)\in\{0,1\}$ \\
+$p$ & packet-loss rate \\
+$\sigma$, $\tilde\sigma$ & semantic-confidence noise; stale-map noise (Eq.~\ref{eq:stale}) \\
+$\Delta t(p)$, $\kappa$ & staleness; staleness-amplification constant \\
+$\Pi=\{\mathcal{R}_1,\dots,\mathcal{R}_K\}$ & partition of the workspace \\
+$\mathcal{V}(\mathcal{R}_k)$ & semantic value (mode mass) of region $\mathcal{R}_k$ \\
+$\mathcal{C}_{comm}(\Pi)$ & communication cost of an allocation \\
+$\rho(p,\sigma)$, $a,b,c$, $\rho_0$ & contraction factor and its coefficients (Eq.~\ref{eq:rho}) \\
+$\epsilon$, $L$ & round bound and its constant (Eq.~\ref{eq:thm2}) \\
+\bottomrule
+\end{tabular}
+\end{table*}
+% *Table~III. Symbols used in Sections III--V. Equation numbers in parentheses follow the body numbering; the glossary spans Eqs. (1)--(10).*
+% ---
+% ==== 本节自检清单 ====
+% - [ ] 信念图 $b(v)$ 多峰非高斯在 III-B 声明 + VI-A 实证承诺
+% - [ ] $\sigma$ 分布来自真实数据，非高斯假设（III-D）
+% - [ ] 陈旧度放大 (7) 表达通信-语义耦合
+% - [ ] 分区目标 (5) 中 $\mathcal{V}$ 为峰质量积分（语义决定结构）
+% - [ ] A3 有界扰动与 §V Theorem 1 前提一致；A3 声明 companion A 提供关联置信度
+% - [x] 符号 $G,c,R_e,\chi,\sigma,\tilde\sigma,\mathcal{V},\Pi$ 全部在符号表覆盖（**Table~III 已补，12-17**）

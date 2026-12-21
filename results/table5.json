@@ -1,0 +1,402 @@
+{
+  "102343992": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 1
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.4789
+    }
+  },
+  "102815859": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.4986
+    }
+  },
+  "103997478_171030525": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.3834
+    }
+  },
+  "103997562_171030642": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.7243
+    }
+  },
+  "103997586_171030666": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 2
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.2088
+    }
+  },
+  "103997718_171030855": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.6134
+    }
+  },
+  "105515175_173104107": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.7523
+    }
+  },
+  "105515211_173104185": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.4051
+    }
+  },
+  "105515286_173104287": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.5859
+    }
+  },
+  "106366353_174226695": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.1869
+    }
+  },
+  "106878858_174886965": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.5566
+    }
+  },
+  "106878915_174887025": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.5228
+    }
+  },
+  "106878960_174887073": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.5625
+    }
+  },
+  "106879005_174887124": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.5539
+    }
+  },
+  "106879044_174887172": {
+    "n_pairs": {
+      "geom_voronoi": 1,
+      "frontier": 1,
+      "infogain": 1,
+      "SAGR": 1,
+      "ours": 1
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.2365
+    }
+  },
+  "106879080_174887211": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.6061
+    }
+  },
+  "107734080_175999881": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.6565
+    }
+  },
+  "107734158_175999998": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.1751
+    }
+  },
+  "107734176_176000019": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 2
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.4614
+    }
+  },
+  "108294465_176709960": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 2
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.4643
+    }
+  },
+  "108294624_176710203": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 2
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.5574
+    }
+  },
+  "108294816_176710461": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.5352
+    }
+  },
+  "108736611_177263226": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.5598
+    }
+  },
+  "108736722_177263382": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 2
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.4336
+    }
+  },
+  "108736884_177263634": {
+    "n_pairs": {
+      "geom_voronoi": 3,
+      "frontier": 3,
+      "infogain": 3,
+      "SAGR": 3,
+      "ours": 3
+    },
+    "ari": {
+      "geom_voronoi": 1.0,
+      "frontier": 1.0,
+      "infogain": 1.0,
+      "SAGR": 1.0,
+      "ours": 0.7103
+    }
+  }
+}

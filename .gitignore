@@ -1,0 +1,46 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/  venv/  env/
+.pytest_cache/
+
+# ---- local state / backups ----
+*.bak
+*.bak_*
+*.tmp
+_verify_out/
+_cache_fig1/
+
+# ---- datasets & payloads (download scripts instead) ----
+HSSD-Hab/
+V2U4Real/
+hssd_cfg/obj0.json
+datasets/
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.pt
+*.pth
+
+# ---- binaries ----
+*.docx
+*.zip
+*.tar.gz
+*.bat
+*.exe
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ---- keep the paper figures + latex ----
+!paper/figures/
+!paper/figures/**
+!paper/latex/
+!paper/latex/**
+!results/figures/
+!results/figures/**

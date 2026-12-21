@@ -1,0 +1,1185 @@
+{
+ "scenes": [
+  {
+   "scene": "102343992",
+   "n_instances": 357,
+   "n_regions": 25,
+   "n_unknown_cat": 47,
+   "n_no_region": 0,
+   "region_of_point": 357,
+   "region_method": {
+    "poly": 288,
+    "nearest": 69
+   },
+   "top_cats": [
+    [
+     "table",
+     93
+    ],
+    [
+     "",
+     46
+    ],
+    [
+     "hedge",
+     20
+    ],
+    [
+     "cabinet",
+     15
+    ],
+    [
+     "stairs",
+     15
+    ],
+    [
+     "desk",
+     14
+    ],
+    [
+     "bench",
+     11
+    ],
+    [
+     "rack",
+     11
+    ]
+   ],
+   "n_unique_cats": 53
+  },
+  {
+   "scene": "102815859",
+   "n_instances": 122,
+   "n_regions": 11,
+   "n_unknown_cat": 23,
+   "n_no_region": 0,
+   "region_of_point": 122,
+   "region_method": {
+    "poly": 99,
+    "nearest": 23
+   },
+   "top_cats": [
+    [
+     "",
+     23
+    ],
+    [
+     "cabinet",
+     19
+    ],
+    [
+     "seat",
+     14
+    ],
+    [
+     "carpet",
+     10
+    ],
+    [
+     "lamp",
+     9
+    ],
+    [
+     "dresser",
+     5
+    ],
+    [
+     "plant",
+     5
+    ],
+    [
+     "table",
+     3
+    ]
+   ],
+   "n_unique_cats": 35
+  },
+  {
+   "scene": "103997478_171030525",
+   "n_instances": 242,
+   "n_regions": 15,
+   "n_unknown_cat": 45,
+   "n_no_region": 0,
+   "region_of_point": 242,
+   "region_method": {
+    "poly": 149,
+    "nearest": 93
+   },
+   "top_cats": [
+    [
+     "",
+     45
+    ],
+    [
+     "dinner_table",
+     38
+    ],
+    [
+     "plant",
+     20
+    ],
+    [
+     "shelf",
+     19
+    ],
+    [
+     "lamp",
+     14
+    ],
+    [
+     "decoration",
+     13
+    ],
+    [
+     "table",
+     9
+    ],
+    [
+     "cabinet",
+     6
+    ]
+   ],
+   "n_unique_cats": 46
+  },
+  {
+   "scene": "103997562_171030642",
+   "n_instances": 277,
+   "n_regions": 14,
+   "n_unknown_cat": 37,
+   "n_no_region": 0,
+   "region_of_point": 277,
+   "region_method": {
+    "poly": 214,
+    "nearest": 63
+   },
+   "top_cats": [
+    [
+     "",
+     31
+    ],
+    [
+     "lamp",
+     25
+    ],
+    [
+     "plant",
+     23
+    ],
+    [
+     "shelf",
+     19
+    ],
+    [
+     "decoration",
+     14
+    ],
+    [
+     "picture",
+     13
+    ],
+    [
+     "table",
+     11
+    ],
+    [
+     "rack",
+     9
+    ]
+   ],
+   "n_unique_cats": 60
+  },
+  {
+   "scene": "103997586_171030666",
+   "n_instances": 258,
+   "n_regions": 8,
+   "n_unknown_cat": 30,
+   "n_no_region": 0,
+   "region_of_point": 258,
+   "region_method": {
+    "poly": 224,
+    "nearest": 34
+   },
+   "top_cats": [
+    [
+     "bottle",
+     32
+    ],
+    [
+     "lamp",
+     18
+    ],
+    [
+     "plant",
+     18
+    ],
+    [
+     "",
+     17
+    ],
+    [
+     "cabinet",
+     15
+    ],
+    [
+     "unknown",
+     13
+    ],
+    [
+     "table",
+     13
+    ],
+    [
+     "cup",
+     10
+    ]
+   ],
+   "n_unique_cats": 53
+  },
+  {
+   "scene": "103997718_171030855",
+   "n_instances": 1410,
+   "n_regions": 16,
+   "n_unknown_cat": 35,
+   "n_no_region": 0,
+   "region_of_point": 1410,
+   "region_method": {
+    "poly": 1204,
+    "nearest": 206
+   },
+   "top_cats": [
+    [
+     "picture",
+     154
+    ],
+    [
+     "cup",
+     145
+    ],
+    [
+     "decoration",
+     128
+    ],
+    [
+     "lamp",
+     111
+    ],
+    [
+     "seat",
+     72
+    ],
+    [
+     "table",
+     65
+    ],
+    [
+     "stool",
+     51
+    ],
+    [
+     "desk_and_chairs",
+     36
+    ]
+   ],
+   "n_unique_cats": 122
+  },
+  {
+   "scene": "105515175_173104107",
+   "n_instances": 1012,
+   "n_regions": 22,
+   "n_unknown_cat": 41,
+   "n_no_region": 0,
+   "region_of_point": 1012,
+   "region_method": {
+    "nearest": 551,
+    "poly": 461
+   },
+   "top_cats": [
+    [
+     "board",
+     158
+    ],
+    [
+     "seat",
+     153
+    ],
+    [
+     "lamp",
+     66
+    ],
+    [
+     "plant",
+     64
+    ],
+    [
+     "shelf",
+     48
+    ],
+    [
+     "balcony",
+     42
+    ],
+    [
+     "table",
+     41
+    ],
+    [
+     "",
+     40
+    ]
+   ],
+   "n_unique_cats": 77
+  },
+  {
+   "scene": "105515211_173104185",
+   "n_instances": 58,
+   "n_regions": 7,
+   "n_unknown_cat": 8,
+   "n_no_region": 0,
+   "region_of_point": 58,
+   "region_method": {
+    "nearest": 11,
+    "poly": 47
+   },
+   "top_cats": [
+    [
+     "wardrobe",
+     8
+    ],
+    [
+     "",
+     8
+    ],
+    [
+     "shelf",
+     6
+    ],
+    [
+     "lamp",
+     5
+    ],
+    [
+     "seat",
+     4
+    ],
+    [
+     "nightstand",
+     4
+    ],
+    [
+     "dresser",
+     3
+    ],
+    [
+     "sink_cabinet",
+     2
+    ]
+   ],
+   "n_unique_cats": 21
+  },
+  {
+   "scene": "105515286_173104287",
+   "n_instances": 374,
+   "n_regions": 24,
+   "n_unknown_cat": 44,
+   "n_no_region": 0,
+   "region_of_point": 374,
+   "region_method": {
+    "poly": 305,
+    "nearest": 69
+   },
+   "top_cats": [
+    [
+     "",
+     41
+    ],
+    [
+     "seat",
+     37
+    ],
+    [
+     "cabinet",
+     27
+    ],
+    [
+     "picture",
+     21
+    ],
+    [
+     "lamp",
+     15
+    ],
+    [
+     "curtain",
+     13
+    ],
+    [
+     "plant",
+     12
+    ],
+    [
+     "carpet",
+     11
+    ]
+   ],
+   "n_unique_cats": 90
+  },
+  {
+   "scene": "106366353_174226695",
+   "n_instances": 488,
+   "n_regions": 13,
+   "n_unknown_cat": 14,
+   "n_no_region": 0,
+   "region_of_point": 488,
+   "region_method": {
+    "poly": 453,
+    "nearest": 35
+   },
+   "top_cats": [
+    [
+     "shelf",
+     191
+    ],
+    [
+     "book_rack",
+     56
+    ],
+    [
+     "lamp",
+     37
+    ],
+    [
+     "table",
+     26
+    ],
+    [
+     "cabinet",
+     22
+    ],
+    [
+     "plant",
+     19
+    ],
+    [
+     "",
+     14
+    ],
+    [
+     "carpet",
+     13
+    ]
+   ],
+   "n_unique_cats": 53
+  },
+  {
+   "scene": "106878858_174886965",
+   "n_instances": 331,
+   "n_regions": 16,
+   "n_unknown_cat": 20,
+   "n_no_region": 0,
+   "region_of_point": 331,
+   "region_method": {
+    "poly": 294,
+    "nearest": 37
+   },
+   "top_cats": [
+    [
+     "shelf",
+     91
+    ],
+    [
+     "book_rack",
+     78
+    ],
+    [
+     "",
+     19
+    ],
+    [
+     "carpet",
+     15
+    ],
+    [
+     "picture",
+     12
+    ],
+    [
+     "cabinet",
+     12
+    ],
+    [
+     "seat",
+     10
+    ],
+    [
+     "lamp",
+     9
+    ]
+   ],
+   "n_unique_cats": 48
+  },
+  {
+   "scene": "106878915_174887025",
+   "n_instances": 344,
+   "n_regions": 10,
+   "n_unknown_cat": 11,
+   "n_no_region": 0,
+   "region_of_point": 344,
+   "region_method": {
+    "poly": 298,
+    "nearest": 46
+   },
+   "top_cats": [
+    [
+     "book_rack",
+     62
+    ],
+    [
+     "shelf",
+     44
+    ],
+    [
+     "plant",
+     30
+    ],
+    [
+     "lamp",
+     26
+    ],
+    [
+     "pillow",
+     13
+    ],
+    [
+     "book",
+     12
+    ],
+    [
+     "vase",
+     11
+    ],
+    [
+     "",
+     10
+    ]
+   ],
+   "n_unique_cats": 62
+  },
+  {
+   "scene": "106878960_174887073",
+   "n_instances": 272,
+   "n_regions": 11,
+   "n_unknown_cat": 20,
+   "n_no_region": 0,
+   "region_of_point": 272,
+   "region_method": {
+    "poly": 219,
+    "nearest": 53
+   },
+   "top_cats": [
+    [
+     "shelf",
+     32
+    ],
+    [
+     "picture",
+     22
+    ],
+    [
+     "mirror",
+     20
+    ],
+    [
+     "",
+     20
+    ],
+    [
+     "candle",
+     19
+    ],
+    [
+     "seat",
+     15
+    ],
+    [
+     "table",
+     14
+    ],
+    [
+     "cabinet",
+     12
+    ]
+   ],
+   "n_unique_cats": 51
+  },
+  {
+   "scene": "106879005_174887124",
+   "n_instances": 150,
+   "n_regions": 8,
+   "n_unknown_cat": 14,
+   "n_no_region": 0,
+   "region_of_point": 150,
+   "region_method": {
+    "poly": 128,
+    "nearest": 22
+   },
+   "top_cats": [
+    [
+     "lamp",
+     38
+    ],
+    [
+     "plant",
+     11
+    ],
+    [
+     "pillow",
+     9
+    ],
+    [
+     "desk_and_chairs",
+     9
+    ],
+    [
+     "table",
+     8
+    ],
+    [
+     "unknown",
+     8
+    ],
+    [
+     "",
+     6
+    ],
+    [
+     "bush",
+     5
+    ]
+   ],
+   "n_unique_cats": 42
+  },
+  {
+   "scene": "106879044_174887172",
+   "n_instances": 540,
+   "n_regions": 10,
+   "n_unknown_cat": 13,
+   "n_no_region": 0,
+   "region_of_point": 540,
+   "region_method": {
+    "poly": 516,
+    "nearest": 24
+   },
+   "top_cats": [
+    [
+     "shelf",
+     218
+    ],
+    [
+     "book_rack",
+     81
+    ],
+    [
+     "cabinet",
+     17
+    ],
+    [
+     "seat",
+     17
+    ],
+    [
+     "",
+     13
+    ],
+    [
+     "lamp",
+     11
+    ],
+    [
+     "plant",
+     11
+    ],
+    [
+     "dresser",
+     9
+    ]
+   ],
+   "n_unique_cats": 78
+  },
+  {
+   "scene": "106879080_174887211",
+   "n_instances": 432,
+   "n_regions": 14,
+   "n_unknown_cat": 23,
+   "n_no_region": 0,
+   "region_of_point": 432,
+   "region_method": {
+    "nearest": 28,
+    "poly": 404
+   },
+   "top_cats": [
+    [
+     "shelf",
+     114
+    ],
+    [
+     "cabinet",
+     63
+    ],
+    [
+     "lamp",
+     32
+    ],
+    [
+     "seat",
+     22
+    ],
+    [
+     "plant",
+     19
+    ],
+    [
+     "picture",
+     17
+    ],
+    [
+     "",
+     15
+    ],
+    [
+     "table",
+     11
+    ]
+   ],
+   "n_unique_cats": 71
+  },
+  {
+   "scene": "107734080_175999881",
+   "n_instances": 217,
+   "n_regions": 23,
+   "n_unknown_cat": 19,
+   "n_no_region": 0,
+   "region_of_point": 217,
+   "region_method": {
+    "nearest": 142,
+    "poly": 75
+   },
+   "top_cats": [
+    [
+     "shelf",
+     25
+    ],
+    [
+     "lamp",
+     20
+    ],
+    [
+     "seat",
+     19
+    ],
+    [
+     "",
+     19
+    ],
+    [
+     "cabinet",
+     13
+    ],
+    [
+     "curtain",
+     10
+    ],
+    [
+     "table",
+     10
+    ],
+    [
+     "carpet",
+     9
+    ]
+   ],
+   "n_unique_cats": 42
+  },
+  {
+   "scene": "107734158_175999998",
+   "n_instances": 553,
+   "n_regions": 18,
+   "n_unknown_cat": 48,
+   "n_no_region": 0,
+   "region_of_point": 553,
+   "region_method": {
+    "poly": 460,
+    "nearest": 93
+   },
+   "top_cats": [
+    [
+     "bush",
+     148
+    ],
+    [
+     "shelf",
+     88
+    ],
+    [
+     "",
+     46
+    ],
+    [
+     "beam",
+     41
+    ],
+    [
+     "plant",
+     30
+    ],
+    [
+     "seat",
+     20
+    ],
+    [
+     "curtain",
+     18
+    ],
+    [
+     "table",
+     14
+    ]
+   ],
+   "n_unique_cats": 56
+  },
+  {
+   "scene": "107734176_176000019",
+   "n_instances": 257,
+   "n_regions": 16,
+   "n_unknown_cat": 13,
+   "n_no_region": 0,
+   "region_of_point": 257,
+   "region_method": {
+    "nearest": 35,
+    "poly": 222
+   },
+   "top_cats": [
+    [
+     "clothes_hanger",
+     58
+    ],
+    [
+     "pillow",
+     23
+    ],
+    [
+     "seat",
+     22
+    ],
+    [
+     "picture",
+     14
+    ],
+    [
+     "cabinet",
+     14
+    ],
+    [
+     "lamp",
+     12
+    ],
+    [
+     "table",
+     10
+    ],
+    [
+     "carpet",
+     10
+    ]
+   ],
+   "n_unique_cats": 47
+  },
+  {
+   "scene": "108294465_176709960",
+   "n_instances": 353,
+   "n_regions": 8,
+   "n_unknown_cat": 8,
+   "n_no_region": 0,
+   "region_of_point": 353,
+   "region_method": {
+    "poly": 332,
+    "nearest": 21
+   },
+   "top_cats": [
+    [
+     "clothes_hanger",
+     116
+    ],
+    [
+     "shelf",
+     45
+    ],
+    [
+     "basket",
+     20
+    ],
+    [
+     "cabinet",
+     19
+    ],
+    [
+     "plant",
+     11
+    ],
+    [
+     "decoration",
+     10
+    ],
+    [
+     "picture",
+     8
+    ],
+    [
+     "bottle",
+     7
+    ]
+   ],
+   "n_unique_cats": 70
+  },
+  {
+   "scene": "108294624_176710203",
+   "n_instances": 206,
+   "n_regions": 13,
+   "n_unknown_cat": 22,
+   "n_no_region": 0,
+   "region_of_point": 206,
+   "region_method": {
+    "poly": 188,
+    "nearest": 18
+   },
+   "top_cats": [
+    [
+     "book_rack",
+     62
+    ],
+    [
+     "table",
+     27
+    ],
+    [
+     "",
+     21
+    ],
+    [
+     "lamp",
+     14
+    ],
+    [
+     "railing",
+     13
+    ],
+    [
+     "carpet",
+     12
+    ],
+    [
+     "seat",
+     9
+    ],
+    [
+     "bed",
+     4
+    ]
+   ],
+   "n_unique_cats": 33
+  },
+  {
+   "scene": "108294816_176710461",
+   "n_instances": 318,
+   "n_regions": 11,
+   "n_unknown_cat": 27,
+   "n_no_region": 0,
+   "region_of_point": 318,
+   "region_method": {
+    "poly": 198,
+    "nearest": 120
+   },
+   "top_cats": [
+    [
+     "vase",
+     55
+    ],
+    [
+     "decoration",
+     26
+    ],
+    [
+     "",
+     26
+    ],
+    [
+     "picture",
+     16
+    ],
+    [
+     "cabinet",
+     16
+    ],
+    [
+     "table",
+     13
+    ],
+    [
+     "pillar",
+     9
+    ],
+    [
+     "carpet",
+     8
+    ]
+   ],
+   "n_unique_cats": 66
+  },
+  {
+   "scene": "108736611_177263226",
+   "n_instances": 403,
+   "n_regions": 17,
+   "n_unknown_cat": 17,
+   "n_no_region": 0,
+   "region_of_point": 403,
+   "region_method": {
+    "poly": 355,
+    "nearest": 48
+   },
+   "top_cats": [
+    [
+     "lamp",
+     38
+    ],
+    [
+     "tray",
+     32
+    ],
+    [
+     "electric_outlet",
+     21
+    ],
+    [
+     "seat",
+     19
+    ],
+    [
+     "cabinet",
+     18
+    ],
+    [
+     "decoration",
+     14
+    ],
+    [
+     "plant",
+     14
+    ],
+    [
+     "flowerpot",
+     14
+    ]
+   ],
+   "n_unique_cats": 92
+  },
+  {
+   "scene": "108736722_177263382",
+   "n_instances": 297,
+   "n_regions": 9,
+   "n_unknown_cat": 5,
+   "n_no_region": 0,
+   "region_of_point": 297,
+   "region_method": {
+    "poly": 285,
+    "nearest": 12
+   },
+   "top_cats": [
+    [
+     "shelf",
+     69
+    ],
+    [
+     "clothes_hanger",
+     58
+    ],
+    [
+     "cabinet",
+     17
+    ],
+    [
+     "pillow",
+     11
+    ],
+    [
+     "lamp",
+     10
+    ],
+    [
+     "toiletry",
+     9
+    ],
+    [
+     "light_switch",
+     8
+    ],
+    [
+     "cosmetic",
+     6
+    ]
+   ],
+   "n_unique_cats": 70
+  },
+  {
+   "scene": "108736884_177263634",
+   "n_instances": 264,
+   "n_regions": 15,
+   "n_unknown_cat": 37,
+   "n_no_region": 0,
+   "region_of_point": 264,
+   "region_method": {
+    "poly": 212,
+    "nearest": 52
+   },
+   "top_cats": [
+    [
+     "",
+     35
+    ],
+    [
+     "seat",
+     22
+    ],
+    [
+     "cabinet",
+     17
+    ],
+    [
+     "carpet",
+     14
+    ],
+    [
+     "lamp",
+     13
+    ],
+    [
+     "plant",
+     12
+    ],
+    [
+     "dresser",
+     8
+    ],
+    [
+     "pillow",
+     8
+    ]
+   ],
+   "n_unique_cats": 68
+  }
+ ],
+ "total_scenes": 25,
+ "total_instances": 9535,
+ "region_method_total": {
+  "poly": 7630,
+  "nearest": 1905
+ }
+}

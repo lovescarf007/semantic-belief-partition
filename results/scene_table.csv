@@ -1,0 +1,26 @@
+sid,n_inst,n_regions,n_labels,regions,poly,nearest,calib,calib_pct
+102343992,357,25,16,balcony;bathroom;bedroom;closet;dining room;garage;hallway;kitchen;laundryroom/mudroom;office;other room;outdoor;rec/game;toilet;tv;workout/gym/exercise,288,69,1118/1120,99.8
+102815859,122,11,10,bedroom;dining booth;entryway/foyer/lobby;hallway;kitchen;laundryroom/mudroom;living room;other room;outdoor;toilet,99,23,480/480,100.0
+103997478_171030525,242,15,14,bathroom;bedroom;dining room;entryway/foyer/lobby;hallway;kitchen;laundryroom/mudroom;office;outdoor;rec/game;spa/sauna;toilet;tv;workout/gym/exercise,149,93,640/640,100.0
+103997562_171030642,277,14,10,bathroom;bedroom;closet;dining room;hallway;kitchen;laundryroom/mudroom;outdoor;toilet;tv,214,63,560/560,100.0
+103997586_171030666,258,8,6,bar;dining room;kitchen;living room;other room;outdoor,224,34,320/320,100.0
+103997718_171030855,1410,16,7,dining room;hallway;kitchen;other room;outdoor;rec/game;toilet,1204,206,640/640,100.0
+105515175_173104107,1012,22,7,bathroom;dining room;hallway;other room;outdoor;rec/game;toilet,461,551,920/920,100.0
+105515211_173104185,58,7,5,balcony;bathroom;bedroom;closet;hallway,47,11,280/280,100.0
+105515286_173104287,374,24,14,bathroom;bedroom;closet;entryway/foyer/lobby;familyroom;garage;hallway;kitchen;laundryroom/mudroom;lounge;office;other room;outdoor;porch/terrace/deck/driveway,305,69,919/1000,91.9
+106366353_174226695,488,13,13,bathroom;bedroom;closet;entryway/foyer/lobby;familyroom;hallway;kitchen;laundryroom/mudroom;living room;office;porch/terrace/deck/driveway;toilet;tv,453,35,520/520,100.0
+106878858_174886965,331,16,12,bathroom;bedroom;closet;dining room;garage;hallway;kitchen;laundryroom/mudroom;living room;office;outdoor;utilityroom/toolroom,294,37,720/720,100.0
+106878915_174887025,344,10,7,bathroom;bedroom;entryway/foyer/lobby;kitchen;living room;porch/terrace/deck/driveway;workout/gym/exercise,298,46,400/400,100.0
+106878960_174887073,272,11,9,bathroom;bedroom;closet;dining room;entryway/foyer/lobby;hallway;kitchen;living room;office,219,53,440/440,100.0
+106879005_174887124,150,8,7,bathroom;bedroom;dining room;familyroom;hallway;kitchen;outdoor,128,22,320/320,100.0
+106879044_174887172,540,10,8,bathroom;bedroom;closet;kitchen;laundryroom/mudroom;living room;office;toilet,516,24,400/400,100.0
+106879080_174887211,432,14,10,bathroom;bedroom;closet;dining room;hallway;kitchen;laundryroom/mudroom;living room;toilet;tv,404,28,560/560,100.0
+107734080_175999881,217,23,12,bathroom;bedroom;closet;dining room;entryway/foyer/lobby;hallway;kitchen;laundryroom/mudroom;living room;office;other room;toilet,75,142,920/920,100.0
+107734158_175999998,553,18,12,bathroom;bedroom;dining room;familyroom;garage;laundryroom/mudroom;living room;office;other room;outdoor;porch/terrace/deck/driveway;toilet,460,93,720/760,94.7
+107734176_176000019,257,16,11,bathroom;bedroom;closet;hallway;kitchen;laundryroom/mudroom;living room;lounge;other room;outdoor;porch/terrace/deck/driveway,222,35,720/720,100.0
+108294465_176709960,353,8,7,balcony;bathroom;closet;hallway;kitchen;laundryroom/mudroom;living room,332,21,320/320,100.0
+108294624_176710203,206,13,9,bathroom;bedroom;dining room;entryway/foyer/lobby;kitchen;laundryroom/mudroom;living room;outdoor;toilet,188,18,516/520,99.2
+108294816_176710461,318,11,5,bathroom;bedroom;hallway;kitchen;living room,198,120,440/440,100.0
+108736611_177263226,403,17,10,bathroom;bedroom;closet;dining room;entryway/foyer/lobby;familyroom;kitchen;laundryroom/mudroom;outdoor;porch/terrace/deck/driveway,355,48,680/680,100.0
+108736722_177263382,297,9,8,bathroom;bedroom;closet;entryway/foyer/lobby;kitchen;living room;office;toilet,285,12,360/360,100.0
+108736884_177263634,264,15,11,bathroom;bedroom;closet;dining room;entryway/foyer/lobby;hallway;kitchen;laundryroom/mudroom;living room;office;toilet,212,52,600/600,100.0

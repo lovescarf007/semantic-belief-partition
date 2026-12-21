@@ -1,0 +1,667 @@
+{
+  "103997718_171030855": {
+    "tier": "C",
+    "methods": {
+      "geom_voronoi": {
+        "ari": 0.111,
+        "recall_auc": 0.1078,
+        "coverage_time": 15.5644,
+        "cross_bottleneck_realloc": 5.0,
+        "sr": 0.0,
+        "spl": 0.0,
+        "n_modes": 38.0,
+        "seeds": 5
+      },
+      "frontier": {
+        "ari": 0.1578,
+        "recall_auc": 0.1214,
+        "coverage_time": 8.7204,
+        "cross_bottleneck_realloc": 5.0,
+        "sr": 0.3333,
+        "spl": 0.1481,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "infogain": {
+        "ari": 0.2744,
+        "recall_auc": 0.2351,
+        "coverage_time": 14.9537,
+        "cross_bottleneck_realloc": 5.0,
+        "sr": 0.3333,
+        "spl": 0.1026,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "geom_coalition": {
+        "ari": 0.0636,
+        "recall_auc": 0.0519,
+        "coverage_time": 15.7175,
+        "cross_bottleneck_realloc": 5.0,
+        "sr": 0.0,
+        "spl": 0.0,
+        "n_modes": 70.0,
+        "seeds": 5
+      },
+      "SAGR": {
+        "ari": 0.9672,
+        "recall_auc": 0.2913,
+        "coverage_time": 5.9231,
+        "cross_bottleneck_realloc": 85.0,
+        "sr": 0.3333,
+        "spl": 0.1111,
+        "n_modes": 54.0,
+        "seeds": 5
+      },
+      "ours_clean": {
+        "ari": 0.4519,
+        "recall_auc": 0.1857,
+        "coverage_time": 2.2147,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 0.0,
+        "spl": 0.0,
+        "n_modes": 6.0,
+        "seeds": 5
+      },
+      "ours": {
+        "ari": 0.1743,
+        "recall_auc": 0.1278,
+        "coverage_time": 1.6231,
+        "cross_bottleneck_realloc": 3.0,
+        "sr": 0.0667,
+        "spl": 0.0333,
+        "n_modes": 45.8,
+        "seeds": 5
+      },
+      "diffippo": {
+        "ari": 0.2116,
+        "recall_auc": 0.3067,
+        "coverage_time": 4.189,
+        "cross_bottleneck_realloc": 4.0,
+        "sr": 0.6667,
+        "spl": 0.2407,
+        "n_modes": 23.0,
+        "seeds": 5
+      },
+      "rp1307": {
+        "ari": 0.1112,
+        "recall_auc": 0.0837,
+        "coverage_time": 3.4054,
+        "cross_bottleneck_realloc": 6.0,
+        "sr": 0.0,
+        "spl": 0.0,
+        "n_modes": 38.0,
+        "seeds": 5
+      }
+    }
+  },
+  "105515175_173104107": {
+    "tier": "C",
+    "methods": {
+      "geom_voronoi": {
+        "ari": 0.2032,
+        "recall_auc": 0.0726,
+        "coverage_time": 32.0123,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 0.0,
+        "spl": 0.0,
+        "n_modes": 32.0,
+        "seeds": 5
+      },
+      "frontier": {
+        "ari": 0.1055,
+        "recall_auc": 0.0784,
+        "coverage_time": 20.0068,
+        "cross_bottleneck_realloc": 1.0,
+        "sr": 0.3333,
+        "spl": 0.2222,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "infogain": {
+        "ari": 0.323,
+        "recall_auc": 0.1534,
+        "coverage_time": 30.5121,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 0.0,
+        "spl": 0.0,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "geom_coalition": {
+        "ari": 0.1532,
+        "recall_auc": 0.04,
+        "coverage_time": 31.594,
+        "cross_bottleneck_realloc": 2.0,
+        "sr": 0.0,
+        "spl": 0.0,
+        "n_modes": 50.0,
+        "seeds": 5
+      },
+      "SAGR": {
+        "ari": 0.3893,
+        "recall_auc": 0.1647,
+        "coverage_time": 5.9456,
+        "cross_bottleneck_realloc": 15.0,
+        "sr": 0.3333,
+        "spl": 0.1619,
+        "n_modes": 77.0,
+        "seeds": 5
+      },
+      "ours_clean": {
+        "ari": 0.0655,
+        "recall_auc": 0.0244,
+        "coverage_time": 1.4192,
+        "cross_bottleneck_realloc": 1.0,
+        "sr": 0.3333,
+        "spl": 0.109,
+        "n_modes": 59.0,
+        "seeds": 5
+      },
+      "ours": {
+        "ari": 0.1066,
+        "recall_auc": 0.0234,
+        "coverage_time": 1.6985,
+        "cross_bottleneck_realloc": 0.8,
+        "sr": 0.4,
+        "spl": 0.128,
+        "n_modes": 137.6,
+        "seeds": 5
+      },
+      "diffippo": {
+        "ari": 0.2036,
+        "recall_auc": 0.0661,
+        "coverage_time": 10.0395,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 0.3333,
+        "spl": 0.109,
+        "n_modes": 25.0,
+        "seeds": 5
+      },
+      "rp1307": {
+        "ari": 0.1936,
+        "recall_auc": 0.0418,
+        "coverage_time": 7.3511,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 0.3333,
+        "spl": 0.0833,
+        "n_modes": 32.0,
+        "seeds": 5
+      }
+    }
+  },
+  "106366353_174226695": {
+    "tier": "C",
+    "methods": {
+      "geom_voronoi": {
+        "ari": 0.3396,
+        "recall_auc": 0.1516,
+        "coverage_time": 8.2421,
+        "cross_bottleneck_realloc": 4.0,
+        "sr": 1.0,
+        "spl": 0.289,
+        "n_modes": 22.0,
+        "seeds": 5
+      },
+      "frontier": {
+        "ari": 0.1862,
+        "recall_auc": 0.1604,
+        "coverage_time": 5.0967,
+        "cross_bottleneck_realloc": 3.0,
+        "sr": 1.0,
+        "spl": 0.5985,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "infogain": {
+        "ari": 0.3637,
+        "recall_auc": 0.2901,
+        "coverage_time": 8.1214,
+        "cross_bottleneck_realloc": 1.0,
+        "sr": 0.6667,
+        "spl": 0.2426,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "geom_coalition": {
+        "ari": 0.3017,
+        "recall_auc": 0.1489,
+        "coverage_time": 8.3168,
+        "cross_bottleneck_realloc": 2.0,
+        "sr": 0.6667,
+        "spl": 0.2339,
+        "n_modes": 24.0,
+        "seeds": 5
+      },
+      "SAGR": {
+        "ari": 0.9023,
+        "recall_auc": 0.171,
+        "coverage_time": 2.7471,
+        "cross_bottleneck_realloc": 27.0,
+        "sr": 1.0,
+        "spl": 0.9394,
+        "n_modes": 40.0,
+        "seeds": 5
+      },
+      "ours_clean": {
+        "ari": 0.3239,
+        "recall_auc": 0.1734,
+        "coverage_time": 1.9778,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 0.6667,
+        "spl": 0.569,
+        "n_modes": 5.0,
+        "seeds": 5
+      },
+      "ours": {
+        "ari": 0.3965,
+        "recall_auc": 0.1815,
+        "coverage_time": 1.5546,
+        "cross_bottleneck_realloc": 1.2,
+        "sr": 0.6667,
+        "spl": 0.5658,
+        "n_modes": 11.8,
+        "seeds": 5
+      },
+      "diffippo": {
+        "ari": 0.2029,
+        "recall_auc": 0.237,
+        "coverage_time": 5.3998,
+        "cross_bottleneck_realloc": 1.0,
+        "sr": 0.6667,
+        "spl": 0.4431,
+        "n_modes": 4.0,
+        "seeds": 5
+      },
+      "rp1307": {
+        "ari": 0.2971,
+        "recall_auc": 0.1003,
+        "coverage_time": 2.6558,
+        "cross_bottleneck_realloc": 3.0,
+        "sr": 0.6667,
+        "spl": 0.4392,
+        "n_modes": 22.0,
+        "seeds": 5
+      }
+    }
+  },
+  "106879044_174887172": {
+    "tier": "C",
+    "methods": {
+      "geom_voronoi": {
+        "ari": 0.3629,
+        "recall_auc": 0.1306,
+        "coverage_time": 6.6994,
+        "cross_bottleneck_realloc": 2.0,
+        "sr": 0.6667,
+        "spl": 0.3516,
+        "n_modes": 23.0,
+        "seeds": 5
+      },
+      "frontier": {
+        "ari": 0.1868,
+        "recall_auc": 0.1344,
+        "coverage_time": 3.7963,
+        "cross_bottleneck_realloc": 2.0,
+        "sr": 1.0,
+        "spl": 0.7289,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "infogain": {
+        "ari": 0.4691,
+        "recall_auc": 0.2246,
+        "coverage_time": 6.5684,
+        "cross_bottleneck_realloc": 1.0,
+        "sr": 0.6667,
+        "spl": 0.2771,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "geom_coalition": {
+        "ari": 0.2911,
+        "recall_auc": 0.0983,
+        "coverage_time": 6.7193,
+        "cross_bottleneck_realloc": 1.0,
+        "sr": 0.6667,
+        "spl": 0.3369,
+        "n_modes": 27.0,
+        "seeds": 5
+      },
+      "SAGR": {
+        "ari": 0.9179,
+        "recall_auc": 0.4263,
+        "coverage_time": 2.2152,
+        "cross_bottleneck_realloc": 26.0,
+        "sr": 1.0,
+        "spl": 0.4799,
+        "n_modes": 27.0,
+        "seeds": 5
+      },
+      "ours_clean": {
+        "ari": 0.8991,
+        "recall_auc": 0.3803,
+        "coverage_time": 2.0069,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 1.0,
+        "spl": 0.5709,
+        "n_modes": 3.0,
+        "seeds": 5
+      },
+      "ours": {
+        "ari": 0.6352,
+        "recall_auc": 0.3229,
+        "coverage_time": 1.4852,
+        "cross_bottleneck_realloc": 0.8,
+        "sr": 1.0,
+        "spl": 0.5755,
+        "n_modes": 9.6,
+        "seeds": 5
+      },
+      "diffippo": {
+        "ari": 0.4531,
+        "recall_auc": 0.3865,
+        "coverage_time": 2.7664,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 1.0,
+        "spl": 0.5778,
+        "n_modes": 6.0,
+        "seeds": 5
+      },
+      "rp1307": {
+        "ari": 0.3459,
+        "recall_auc": 0.1134,
+        "coverage_time": 1.6313,
+        "cross_bottleneck_realloc": 2.0,
+        "sr": 1.0,
+        "spl": 0.509,
+        "n_modes": 23.0,
+        "seeds": 5
+      }
+    }
+  },
+  "106879080_174887211": {
+    "tier": "C",
+    "methods": {
+      "geom_voronoi": {
+        "ari": 0.3598,
+        "recall_auc": 0.22,
+        "coverage_time": 9.3456,
+        "cross_bottleneck_realloc": 2.0,
+        "sr": 0.6667,
+        "spl": 0.2534,
+        "n_modes": 21.0,
+        "seeds": 5
+      },
+      "frontier": {
+        "ari": 0.3059,
+        "recall_auc": 0.2541,
+        "coverage_time": 3.9373,
+        "cross_bottleneck_realloc": 6.0,
+        "sr": 1.0,
+        "spl": 0.5056,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "infogain": {
+        "ari": 0.4106,
+        "recall_auc": 0.3487,
+        "coverage_time": 9.0965,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 0.3333,
+        "spl": 0.1053,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "geom_coalition": {
+        "ari": 0.3598,
+        "recall_auc": 0.22,
+        "coverage_time": 9.3456,
+        "cross_bottleneck_realloc": 2.0,
+        "sr": 0.6667,
+        "spl": 0.2534,
+        "n_modes": 21.0,
+        "seeds": 5
+      },
+      "SAGR": {
+        "ari": 0.8188,
+        "recall_auc": 0.2908,
+        "coverage_time": 2.3613,
+        "cross_bottleneck_realloc": 16.0,
+        "sr": 0.3333,
+        "spl": 0.1111,
+        "n_modes": 31.0,
+        "seeds": 5
+      },
+      "ours_clean": {
+        "ari": 0.5799,
+        "recall_auc": 0.3331,
+        "coverage_time": 1.8447,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 0.6667,
+        "spl": 0.2405,
+        "n_modes": 4.0,
+        "seeds": 5
+      },
+      "ours": {
+        "ari": 0.5046,
+        "recall_auc": 0.2815,
+        "coverage_time": 1.4789,
+        "cross_bottleneck_realloc": 0.4,
+        "sr": 0.8,
+        "spl": 0.2994,
+        "n_modes": 12.2,
+        "seeds": 5
+      },
+      "diffippo": {
+        "ari": 0.4246,
+        "recall_auc": 0.337,
+        "coverage_time": 2.5079,
+        "cross_bottleneck_realloc": 5.0,
+        "sr": 1.0,
+        "spl": 0.3685,
+        "n_modes": 14.0,
+        "seeds": 5
+      },
+      "rp1307": {
+        "ari": 0.3676,
+        "recall_auc": 0.1985,
+        "coverage_time": 1.9814,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 0.6667,
+        "spl": 0.2278,
+        "n_modes": 21.0,
+        "seeds": 5
+      }
+    }
+  },
+  "107734158_175999998": {
+    "tier": "C",
+    "methods": {
+      "geom_voronoi": {
+        "ari": 0.2191,
+        "recall_auc": 0.1427,
+        "coverage_time": 26.9179,
+        "cross_bottleneck_realloc": 2.0,
+        "sr": 0.3333,
+        "spl": 0.094,
+        "n_modes": 24.0,
+        "seeds": 5
+      },
+      "frontier": {
+        "ari": 0.1037,
+        "recall_auc": 0.1399,
+        "coverage_time": 14.4549,
+        "cross_bottleneck_realloc": 11.0,
+        "sr": 0.6667,
+        "spl": 0.3466,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "infogain": {
+        "ari": 0.279,
+        "recall_auc": 0.2176,
+        "coverage_time": 23.3884,
+        "cross_bottleneck_realloc": 2.0,
+        "sr": 0.3333,
+        "spl": 0.1019,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "geom_coalition": {
+        "ari": 0.1723,
+        "recall_auc": 0.1521,
+        "coverage_time": 26.071,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 0.3333,
+        "spl": 0.1019,
+        "n_modes": 27.0,
+        "seeds": 5
+      },
+      "SAGR": {
+        "ari": 0.6076,
+        "recall_auc": 0.2414,
+        "coverage_time": 6.3324,
+        "cross_bottleneck_realloc": 20.0,
+        "sr": 0.6667,
+        "spl": 0.391,
+        "n_modes": 92.0,
+        "seeds": 5
+      },
+      "ours_clean": {
+        "ari": 0.3337,
+        "recall_auc": 0.1205,
+        "coverage_time": 1.9545,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 0.3333,
+        "spl": 0.3,
+        "n_modes": 2.0,
+        "seeds": 5
+      },
+      "ours": {
+        "ari": 0.231,
+        "recall_auc": 0.1214,
+        "coverage_time": 1.7313,
+        "cross_bottleneck_realloc": 1.4,
+        "sr": 0.9333,
+        "spl": 0.4166,
+        "n_modes": 90.8,
+        "seeds": 5
+      },
+      "diffippo": {
+        "ari": 0.2361,
+        "recall_auc": 0.3779,
+        "coverage_time": 15.3738,
+        "cross_bottleneck_realloc": 1.0,
+        "sr": 0.6667,
+        "spl": 0.4138,
+        "n_modes": 6.0,
+        "seeds": 5
+      },
+      "rp1307": {
+        "ari": 0.204,
+        "recall_auc": 0.0914,
+        "coverage_time": 9.9613,
+        "cross_bottleneck_realloc": 0.0,
+        "sr": 1.0,
+        "spl": 0.6194,
+        "n_modes": 24.0,
+        "seeds": 5
+      }
+    }
+  },
+  "108736611_177263226": {
+    "tier": "C",
+    "methods": {
+      "geom_voronoi": {
+        "ari": 0.3144,
+        "recall_auc": 0.1653,
+        "coverage_time": 8.6359,
+        "cross_bottleneck_realloc": 3.0,
+        "sr": 0.0,
+        "spl": 0.0,
+        "n_modes": 20.0,
+        "seeds": 5
+      },
+      "frontier": {
+        "ari": 0.1945,
+        "recall_auc": 0.1853,
+        "coverage_time": 5.2495,
+        "cross_bottleneck_realloc": 11.0,
+        "sr": 1.0,
+        "spl": 0.6566,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "infogain": {
+        "ari": 0.2884,
+        "recall_auc": 0.1853,
+        "coverage_time": 8.6599,
+        "cross_bottleneck_realloc": 1.0,
+        "sr": 0.0,
+        "spl": 0.0,
+        "n_modes": 8.0,
+        "seeds": 5
+      },
+      "geom_coalition": {
+        "ari": 0.3144,
+        "recall_auc": 0.1653,
+        "coverage_time": 8.6359,
+        "cross_bottleneck_realloc": 3.0,
+        "sr": 0.0,
+        "spl": 0.0,
+        "n_modes": 20.0,
+        "seeds": 5
+      },
+      "SAGR": {
+        "ari": 0.6114,
+        "recall_auc": 0.1801,
+        "coverage_time": 2.5732,
+        "cross_bottleneck_realloc": 42.0,
+        "sr": 0.6667,
+        "spl": 0.3805,
+        "n_modes": 55.0,
+        "seeds": 5
+      },
+      "ours_clean": {
+        "ari": 0.2798,
+        "recall_auc": 0.0831,
+        "coverage_time": 1.6505,
+        "cross_bottleneck_realloc": 2.0,
+        "sr": 0.6667,
+        "spl": 0.3104,
+        "n_modes": 7.0,
+        "seeds": 5
+      },
+      "ours": {
+        "ari": 0.4365,
+        "recall_auc": 0.0997,
+        "coverage_time": 1.5622,
+        "cross_bottleneck_realloc": 1.8,
+        "sr": 0.7333,
+        "spl": 0.3168,
+        "n_modes": 17.6,
+        "seeds": 5
+      },
+      "diffippo": {
+        "ari": 0.3091,
+        "recall_auc": 0.2449,
+        "coverage_time": 3.4153,
+        "cross_bottleneck_realloc": 3.0,
+        "sr": 0.6667,
+        "spl": 0.3571,
+        "n_modes": 10.0,
+        "seeds": 5
+      },
+      "rp1307": {
+        "ari": 0.3007,
+        "recall_auc": 0.0871,
+        "coverage_time": 2.5228,
+        "cross_bottleneck_realloc": 5.0,
+        "sr": 0.6667,
+        "spl": 0.3426,
+        "n_modes": 20.0,
+        "seeds": 5
+      }
+    }
+  }
+}

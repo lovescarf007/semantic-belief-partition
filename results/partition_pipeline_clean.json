@@ -1,0 +1,362 @@
+{
+  "102343992": {
+    "cats": [
+      "table",
+      "hedge",
+      "cabinet"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.0
+    ],
+    "ari_mean": 0.0,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "102815859": {
+    "cats": [
+      "cabinet",
+      "seat",
+      "carpet"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.6075
+    ],
+    "ari_mean": 0.6075,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "103997478_171030525": {
+    "cats": [
+      "dinner_table",
+      "plant",
+      "shelf"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.7692
+    ],
+    "ari_mean": 0.7692,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "103997562_171030642": {
+    "cats": [
+      "lamp",
+      "plant",
+      "shelf"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.556
+    ],
+    "ari_mean": 0.556,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "103997586_171030666": {
+    "cats": [
+      "bottle",
+      "lamp",
+      "plant"
+    ],
+    "seeds": 1,
+    "aris": [
+      -0.0592
+    ],
+    "ari_mean": -0.0592,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "103997718_171030855": {
+    "cats": [
+      "picture",
+      "cup",
+      "decoration"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.4042
+    ],
+    "ari_mean": 0.4042,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "105515175_173104107": {
+    "cats": [
+      "board",
+      "seat",
+      "lamp"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.0655
+    ],
+    "ari_mean": 0.0655,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "105515211_173104185": {
+    "cats": [
+      "wardrobe",
+      "shelf",
+      "lamp"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.2553
+    ],
+    "ari_mean": 0.2553,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "105515286_173104287": {
+    "cats": [
+      "seat",
+      "cabinet",
+      "picture"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.2905
+    ],
+    "ari_mean": 0.2905,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "106366353_174226695": {
+    "cats": [
+      "shelf",
+      "book_rack",
+      "lamp"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.2804
+    ],
+    "ari_mean": 0.2804,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "106878858_174886965": {
+    "cats": [
+      "shelf",
+      "book_rack",
+      "carpet"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.6173
+    ],
+    "ari_mean": 0.6173,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "106878915_174887025": {
+    "cats": [
+      "book_rack",
+      "shelf",
+      "plant"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.4034
+    ],
+    "ari_mean": 0.4034,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "106878960_174887073": {
+    "cats": [
+      "shelf",
+      "picture",
+      "mirror"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.0
+    ],
+    "ari_mean": 0.0,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "106879005_174887124": {
+    "cats": [
+      "lamp",
+      "plant",
+      "pillow"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.3284
+    ],
+    "ari_mean": 0.3284,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "106879044_174887172": {
+    "cats": [
+      "shelf",
+      "book_rack",
+      "cabinet"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.8767
+    ],
+    "ari_mean": 0.8767,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "106879080_174887211": {
+    "cats": [
+      "shelf",
+      "cabinet",
+      "lamp"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.5719
+    ],
+    "ari_mean": 0.5719,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "107734158_175999998": {
+    "cats": [
+      "bush",
+      "shelf",
+      "beam"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.3133
+    ],
+    "ari_mean": 0.3133,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "107734176_176000019": {
+    "cats": [
+      "clothes_hanger",
+      "pillow",
+      "seat"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.3711
+    ],
+    "ari_mean": 0.3711,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "108294465_176709960": {
+    "cats": [
+      "clothes_hanger",
+      "shelf",
+      "basket"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.399
+    ],
+    "ari_mean": 0.399,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "108294624_176710203": {
+    "cats": [
+      "book_rack",
+      "table",
+      "lamp"
+    ],
+    "seeds": 1,
+    "aris": [
+      -0.1775
+    ],
+    "ari_mean": -0.1775,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "108294816_176710461": {
+    "cats": [
+      "vase",
+      "decoration",
+      "picture"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.4022
+    ],
+    "ari_mean": 0.4022,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "108736611_177263226": {
+    "cats": [
+      "lamp",
+      "tray",
+      "electric_outlet"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.2594
+    ],
+    "ari_mean": 0.2594,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "108736722_177263382": {
+    "cats": [
+      "shelf",
+      "clothes_hanger",
+      "cabinet"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.4185
+    ],
+    "ari_mean": 0.4185,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  },
+  "108736884_177263634": {
+    "cats": [
+      "seat",
+      "cabinet",
+      "carpet"
+    ],
+    "seeds": 1,
+    "aris": [
+      0.5429
+    ],
+    "ari_mean": 0.5429,
+    "ari_std": 0.0,
+    "perturb_sigma": 0.0,
+    "bottleneck": false
+  }
+}

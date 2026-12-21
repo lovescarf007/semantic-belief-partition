@@ -1,0 +1,60 @@
+%% !TeX program = pdflatex
+%% 论文 B（IEEE T-ASE）-- 由 md2tex_paperB.py 生成的骨架
+%% 生成时间：2026-12-21 03:27
+%%
+%% 目录自包含：figures/（fig7/8/9）与 references.bib 已拷入，整包上传即可编译。
+\documentclass[journal]{IEEEtran}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage[colorlinks=true,citecolor=blue,linkcolor=black,urlcolor=blue]{hyperref}
+
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newtheorem{assumption}{Assumption}
+\newtheorem{remark}{Remark}
+\newenvironment{proof}[1][Proof]{\par\noindent{\itshape #1: }}{\hspace*{\fill}\nobreakspace$\square$\par}
+
+\graphicspath{{figures/}}
+
+\begin{document}
+
+\title{Where the Peaks Are: Open-Vocabulary Semantic Belief Map Driven Region Partition for Heterogeneous Aerial-Ground Teams in Confined Spaces}
+\author{Anonymous Author(s)}%%
+
+\maketitle
+
+\begin{IEEEkeywords}
+Multi-robot systems, task allocation, region partition, open-vocabulary perception, aerial-ground cooperation, convergence analysis
+\end{IEEEkeywords}
+
+\input{sec01_intro}
+
+\input{sec02_related}
+
+\input{sec03_problem}
+
+\input{sec04_method}
+
+\input{sec05_theory}
+
+\input{sec06_experiments}
+
+\input{sec07_conclusion}
+
+\appendices
+
+\input{appA_proof}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,73 @@
+%% ===== 投稿正文 =====
+% ==== 论文 B · §VII. Discussion and Limitations · §VIII. Conclusion ====
+% ---
+% ==== VII. Discussion and Limitations ==== (\subsection 由下文 latex 块给出)
+\section{Discussion and Conclusion}
+
+\subsection{Discussion}
+
+\emph{Why semantics determines structure.} The partition follows the modes of
+$b(v)$ (Eq.~\ref{eq:modes}): a different instruction shifts the peaks, hence
+the regions, while geometric methods partition the same space identically
+regardless of instruction (Table~VI): the instruction acts on the partition
+through the belief modes, which is exactly the role of a determinant rather
+than a weight.
+
+\emph{Why the joint perturbation matters.} Table~VIII shows that
+communication-only adaptation leaves a residual held-out penalty under
+semantic noise: at $25\%$ packet loss and high $\sigma$, ours-joint lowers the
+penalty to $-37.5\%$ against $-23.3\%$ for comm-adaptive and $-7.9\%$ for the
+nominal strategy; the gap to comm-adaptive ($14.2$\,pp) grows with $\sigma$
+and is $2.1$\,pp at low $\sigma$. The cross term $c$ of
+Theorem~\ref{thm:1} has the sign predicted by the proof ($c>0$) but its
+estimate is not statistically significant ($t=1.45$), so we read Eq.~\ref{eq:coupling}
+as a directional mechanism rather than a tested law.
+\subsection{Limitations}
+
+Four limitations delimit the scope:
+\begin{enumerate}
+\item The simulation is the decision layer; only the semantic input is
+      real-data-derived, while motion and communication are simulated.
+\item Bottleneck traversability estimation error is not fully closed in the
+      loop (Algorithm~\ref{alg:bottleneck} assumes a confidence estimate).
+\item Convergence relies on the bounded-perturbation assumption
+      ($p<p_{\max},\sigma<\sigma_{\max}$, Section~V).
+\item All experiments are at the decision layer: a single UAV and $N_g$
+      ground robots, evaluated over fleet sizes up to 12 robots (Table~IX);
+      the partition chain itself is fleet-size agnostic and only the
+      coalition step scales with $N$.
+\end{enumerate}
+Future work: physical deployment, and closing the loop with the cross-view
+association confidence.
+% **中文要点**：
+% - §VII 第一段把"为什么语义决定结构"回到峰与价值的关系（呼应 III-B 多峰声明 + Table~VI），形成"声明→实证→解释"闭环。
+% - 局限 1 诚实写"语义真实、运动/通信仿真"——这是 R2 的诚实版本，反而加分。局限 2/3/4 与框架一致。
+% - companion A 的闭环联调放在未来工作，完成两篇耦合声明的收尾（R8）。
+% ---
+% ==== VIII. Conclusion ==== (\subsection 由下文 latex 块给出)
+\subsection{Conclusion}
+
+This paper anchored the partition of a confined-space aerial-ground team on
+the multi-modal structure of an open-vocabulary belief map. Modes detected
+under structural-connectivity constraints give regions that track value
+instead of geometry; bottleneck-aware refinement makes narrow passages
+first-class boundaries; a coalition game with an explicit contraction
+condition and round bound converges under joint semantic-confidence and
+packet-loss perturbation. On HSSD-hab and confined simulations with
+real-data semantic inputs, re-specifying the instruction moves the partition,
+the semantic gap over geometric partitioning is positive in every
+bottleneck-width tier while the ratio itself shows no monotone ordering, and
+joint adaptation reports a held-out penalty of $-37.5\%$ at $25\%$ packet
+loss with high noise, against $-7.9\%$ for a nominal strategy, relative to
+our own $(p{=}0,\sigma{=}\mathrm{low})$ reference.
+% **中文要点**：
+% - Conclusion 三要素回扣：信念图多峰结构（问题/物理对象）、结构瓶颈（约束）、联合扰动收敛（理论）。
+% - **末句已改实测（12-17，C2）**：换指令变结构（Table~VI，0.511 vs 1.000）、瓶颈分档 gap 均正但**无单调趋势 ⇒ 不再写 critical ratio / $R^*$**（Fig.7 离散档位）、**25% 丢包 + high σ 下 ours-joint 惩罚 −37.5% vs nominal −7.9%**（相对自己的 (0,low) 零点；RP13_08 的 14.4% 是文献锚点、不同标定，已在摘要同句声明、不写进 conclusion 的同一数字里）。**不再写 14.4%→W%**。  **§VII 的 $c>0$ 口径已区分为「方向成立、t=1.45 不显著」（C3）**。
+% - 与论文 A 的 Conclusion 不重复：A 讲关联可靠性+精度下界，B 讲分区结构+收敛保证。
+% ---
+% ==== 本节自检清单 ====
+% - [ ] §VII 第一段回扣 III-B 多峰 + Table~VI
+% - [ ] 局限 1–4 与框架 VII 一致，未矛盾
+% - [ ] companion A 仅声明不展开（R8）
+% - [x] Conclusion 含三贡献实证（换指令 Table~VI / 瓶颈分档无单调、不给 R* Fig.7 / 25% 丢包 −37.5% vs −7.9%，12-17）
+% - [ ] 与 A 篇 Conclusion 无重复段落

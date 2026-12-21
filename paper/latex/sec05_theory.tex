@@ -1,0 +1,163 @@
+%% ===== 投稿正文 =====
+% ==== 论文 B · §V. Convergence Analysis ====
+% 目标：把"双重扰动下的分区收敛"从经验观察变成**可证明的保证**（期刊论文理论章必须独立成节）。
+% 新公式：(8) 势函数、(9) Theorem 1 条件、(10) Theorem 2 上界。
+% **交叉项 $c\,p\sigma$ 是全文理论最亮点**（耦合强于单独之和），需实验验证 $c>0$。
+% ---
+% ==== V-A. Baseline Without Perturbation ==== (\subsection 由下文 latex 块给出)
+\section{Convergence Analysis}
+
+\subsection{Baseline Without Perturbation}
+
+We retain the standard potential function of a coalition potential game \cite{monderer1996}:
+\begin{equation}
+  \Phi(\Pi) = \sum_i u_i(C_i)
+  + \frac{1}{2}\sum_{i\neq j}\phi_{ij},
+  \label{eq:potential}
+\end{equation}
+where $\phi_{ij}$ are pairwise interaction terms. Under no perturbation the
+best-response dynamic monotonically increases $\Phi$ and converges to a
+Nash equilibrium; we re-use this baseline and extend it below.
+% **中文要点**：(8) 势函数复用大论文 4.5，明确"retain... from our prior analysis"——这是理论延续性的声明，避免重复发表的归属问题。V-B 在其上叠加扰动。
+% ---
+% ==== V-B. Convergence Under Joint Perturbation ==== (\subsection 由下文 latex 块给出)
+\subsection{Convergence Under Joint Perturbation}
+
+\begin{theorem}[Convergence under joint perturbation]
+\label{thm:1}
+Let $p$ be the packet-loss rate and $\sigma$ the semantic-confidence noise
+(Section~III-D). If $p<p_{\max}$ and $\sigma<\sigma_{\max}$, and the
+contraction factor satisfies
+\begin{equation}
+  \rho(p,\sigma) = \rho_0 + a\,p + b\,\sigma + c\,p\sigma \;<\; 1,
+  \label{eq:rho}
+\end{equation}
+then the best-response dynamic converges in expectation to an
+$\epsilon$-Nash equilibrium, with $\epsilon$ given explicitly by
+\begin{equation}
+  \epsilon \le \frac{L\,(p + \sigma + c\,p\sigma)}{1 - \rho(p,\sigma)}.
+  \label{eq:thm2}
+\end{equation}
+\end{theorem}
+
+\begin{proof}[Proof sketch]
+The perturbation enters the belief and thus the utility (Eq.~\ref{eq:utility}) as a bounded
+zero-mean disturbance plus a coupling term $\kappa\,\Delta t(p)$ (Eq.~\ref{eq:stale}). The
+potential $\Phi$ (Eq.~\ref{eq:potential}) remains a Lyapunov function whose increment is contracted
+by $\rho(p,\sigma)$; the cross term $c\,p\sigma$ captures that communication
+loss and semantic noise amplify each other. A martingale-difference argument
+bounds the expected deviation, giving Eq.~\ref{eq:thm2}. Full proof in Appendix~\ref{app:proof}.
+\end{proof}
+% **中文要点**：
+% - **(9) 的 $c\,p\sigma$ 交叉项是全文理论最亮点**：它数学地表达"通信丢失 + 语义噪声的耦合效应强于两者单独作用之和"。若实验（§VI-E 全因子）验证 $c>0$，这是本文理论部分最硬的贡献——直接超越 RP13_08（只有 $p$ 单扰动、无理论）。
+% - (10) 收敛轮数上界 $\epsilon \le L(p+\sigma+cp\sigma)/(1-\rho)$ 给出"扰动越大、轮数越多"的定量关系，是 Fig.9（理论 vs 实测）的来源。
+% - 证明放 Appendix B，正文给 sketch（期刊常规）。若证明做不出来，按框架"降级预案"改为有界性 + 经验收敛性分析，诚实表述为 *analysis* 而非 *guarantee*。
+% ---
+% ---
+% ==== V-B'. Why the Perturbations Do Not Compose ==== (\subsection 由下文 latex 块给出)
+\subsection{Why the Perturbations Do Not Compose}
+
+Decompose the perturbed potential increment into a nominal part
+$\Delta_i \Phi_0$ and a residual bounded by $|r_i| \le L_i\,(p+\sigma)$
+(Eq.~\ref{eq:stale}, Eq.~\ref{eq:thm2}). The factor $\rho(p,\sigma)$ in
+Eq.~\ref{eq:rho} is the small-gain gain of that perturbation loop; the
+loop is stable exactly when $\rho < 1$, and the $\epsilon$ of
+Eq.~\ref{eq:thm2} is its first-order bias.
+The two sources do not act on the same slot of the loop. Packet loss
+makes the \emph{state} stale---a robot plans on an outdated map---whereas
+semantic noise perturbs the \emph{observation}---the value read from that
+map. Both hit the same map, in the same round: the stale map is the very
+object whose confidence is estimated in Section~III-D. Their effects
+therefore multiply, which is where the $c\,p\sigma$ term of
+Eq.~\ref{eq:rho} comes from. Closing the two sources one at a time gives
+a bound that holds only at $p=0$ or $\sigma=0$ and misses the joint
+degradation by $c(p\sigma)$ (Eq.~\ref{eq:coupling}); the full factorial
+of Section~VI-D, rather than two one-dimensional sweeps, is what the
+claim requires.
+% **中文要点**：V-B' 是"理论为什么不弱"的补丁段：小增益观点把 ρ<1 讲成环路稳定、ε 讲成一阶偏差；**两个扰动作用在同一量的不同角色上**（丢包=状态陈旧、语义噪声=观测带噪）⇒ 乘性交叉项 c·p·σ，单源界只在 p=0 或 σ=0 时成立。
+% ==== V-C. Degradation Relation ==== (\subsection 由下文 latex 块给出)
+\subsection{Degradation Relation}
+
+We contrast $\rho(p,0)$ and $\rho(0,\sigma)$ with $\rho(p,\sigma)$. The
+cross term implies
+\begin{equation}
+  \rho(p,\sigma) \;>\; \rho(p,0) + \rho(0,\sigma) - \rho_0,
+  \label{eq:coupling}
+\end{equation}
+i.e., the joint perturbation degrades convergence strictly more than the sum
+of its parts. We verify this empirically in Section~VI-D by fitting $c$ from
+the full-factorial data.
+% **中文要点**：(11) 这里编号与 IV-F 的触发 (11) 冲突——实际应为新编号。修正：本节的耦合关系公式标为 (11) 会与 IV-F 触发公式 (11) 撞号。我把它改为 (11') 或直接顺延。见下方"编号修正"。
+% ---
+% ==== V-D. Numerical Validation ==== (\subsection 由下文 latex 块给出)
+\subsection{Numerical Validation}
+
+We plot the theoretical convergence-round curve from Eq.~\ref{eq:thm2} against measured
+scatters over $\ge 5$ seeds (Fig.~\ref{fig:fig9_convergence}), and report the fitted $c$ of Eq.~\ref{eq:rho}. A
+positive $c$ confirms the coupling claim of Section~V-D.
+% **中文要点**：Fig.9（理论曲线 vs 实测散点）是 Theorem 1/2 的实证闭环，也是 R4（"收敛性假设过强"）的应对——给出 $(p_{\max},\sigma_{\max})$ 的数值估计（从实验反推可行域）+ 散点验证。
+% ---
+% ==== V-D'. Limiting Cases of the Bound ==== (\subsection 由下文 latex 块给出)
+\subsection{Limiting Cases of the Bound}
+
+Three limits of Eq.~\ref{eq:rho} and Eq.~\ref{eq:thm2} fix the
+interpretation.
+\emph{No communication loss} ($p\to 0$): the map is fresh, the coupling
+term vanishes, and the bound collapses to its single-source form
+$\rho(0,\sigma)=\rho_0+b\,\sigma$; the allocation converges for any
+$\sigma<\sigma_{\max}=(1-\rho_0)/b$.
+\emph{No semantic noise} ($\sigma\to 0$): the second factor vanishes
+independently of $c$, and $\rho(p,0)$ recovers the loss-only analysis
+\cite{lott2026bundle}; the two sources are only visible when both are
+present.
+\emph{Confined-space residue} ($p,\sigma\to 0$): $\epsilon\to 0$ and the
+bound recovers the undisturbed potential-game baseline \cite{monderer1996}.
+A larger cross term therefore rescales how fast convergence degrades as
+either perturbation grows, and the fitted $c$ of Section~VI-D is the
+empirical counterpart of that sensitivity.
+% **中文要点**：V-D' 给 ρ 与 ε 三个极限（p→0 / σ→0 / p,σ→0）的数学含义，并与 ch4.5 势博弈基线、RP13_08 单源分析挂钩；把"c 的意义"落到可操作的话上。
+% ==== 公式编号映射（内部维护用，不进正文） ====
+% §IV 已用 (11) 触发重分配、(12) 扩散规划。§V 理论项应顺延：
+% ---- Markdown 表格 -> tabular（caption/label 由锚点注入：tab:numbering）----
+\begin{table*}[t]
+\centering
+\footnotesize
+\caption{Mapping between the framework checklist numbering and the body equations.}
+\label{tab:numbering}
+\begin{tabular}{lll}
+\toprule
+Body eq. & Content & Checklist \# \\
+\midrule
+(10) & potential $\Phi$ & (8) \\
+(11) & Theorem 1 condition $\rho(p,\sigma)$ & (9) \\
+(12) & Theorem 2 bound $\epsilon$ & (10) \\
+(9) & reallocation trigger (Section IV-F) & (11) \\
+(8) & diffusion planning objective (Section IV-E) & (12) \\
+(13) & coupling relation $\rho(p,\sigma)>\rho(p,0)+\rho(0,\sigma)-\rho_0$ & new in V-D \\
+\bottomrule
+\end{tabular}
+\end{table*}
+% 即 V-C 的耦合关系公式是本文新增、框架清单未列的，编号为 (13)。投稿前以正文为准，B_08 公式索引同步更新。
+% ---
+% ==== V-E. Assumptions and Scope ==== (\subsection 由下文 latex 块给出)
+\subsection{Assumptions and Scope of the Guarantee}
+
+The bound holds under the finite-state and bounded-perturbation
+assumptions: a finite robot set with finitely many admissible coalitions,
+zero-mean bounded semantic noise, and a loss-driven staleness of the form
+Eq.~\ref{eq:stale}. These are standard potential-game assumptions
+\cite{monderer1996}; the two terms we add absent there are the
+cross-bottleneck cost and the semantic value $V(\cdot)$. If the strict contraction
+$\rho<1$ cannot be verified for a particular $(p,\sigma)$ pair, the
+result degrades to a \emph{boundedness} statement rather than a
+contraction guarantee; the body reports the contraction version and the
+fitted region of Eq.~\ref{eq:rho} (Section~VI-D). The proof of
+Theorem~\ref{thm:1} under these assumptions is given in
+Appendix~\ref{app:proof}.
+% **中文要点**：V-E 把假设/降级预案写到正文（此前只在附录与中文要点里）——期刊审稿人要能直接看到"什么情况下保证成立、什么情况下只给有界性"。
+% ==== 本节自检清单 ====
+% - [ ] Theorem 1/2 编号 (9)(10)，假设 $(p_{\max},\sigma_{\max})$ 显式
+% - [ ] 交叉项 $c\,p\sigma$ 在 V-C 与 §VI-E 实验中均有验证计划
+% - [ ] 证明 sketch 放正文、完整放 Appendix B
+% - [ ] 降级预案（有界性 + 经验收敛）已在 V-B 注明
+% - [ ] 编号修正：V-C 耦合关系为 (13)，不与 IV-F (11) 冲突

@@ -1,0 +1,477 @@
+{
+  "102343992": {
+    "cats": [
+      "table",
+      "hedge",
+      "cabinet"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.3849,
+      0.283,
+      0.4257,
+      0.4595,
+      0.1989
+    ],
+    "ari_mean": 0.3504,
+    "ari_std": 0.0962,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "102815859": {
+    "cats": [
+      "cabinet",
+      "seat",
+      "carpet"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.5576,
+      0.6775,
+      0.404,
+      0.6034,
+      0.376
+    ],
+    "ari_mean": 0.5237,
+    "ari_std": 0.116,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "103997478_171030525": {
+    "cats": [
+      "dinner_table",
+      "plant",
+      "shelf"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.6288,
+      0.5354,
+      0.74,
+      0.5762,
+      0.5423
+    ],
+    "ari_mean": 0.6045,
+    "ari_std": 0.0754,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "103997562_171030642": {
+    "cats": [
+      "lamp",
+      "plant",
+      "shelf"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.4457,
+      0.3813,
+      0.3645,
+      0.3381,
+      0.4113
+    ],
+    "ari_mean": 0.3882,
+    "ari_std": 0.0373,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "103997586_171030666": {
+    "cats": [
+      "bottle",
+      "lamp",
+      "plant"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.4934,
+      0.3988,
+      0.4097,
+      0.5714,
+      0.4644
+    ],
+    "ari_mean": 0.4675,
+    "ari_std": 0.0625,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "103997718_171030855": {
+    "cats": [
+      "picture",
+      "cup",
+      "decoration"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.1445,
+      0.1272,
+      0.1442,
+      0.1845,
+      0.1809
+    ],
+    "ari_mean": 0.1563,
+    "ari_std": 0.0225,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "105515175_173104107": {
+    "cats": [
+      "board",
+      "seat",
+      "lamp"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.1068,
+      0.0895,
+      0.0853,
+      0.1244,
+      0.1148
+    ],
+    "ari_mean": 0.1042,
+    "ari_std": 0.0148,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "105515211_173104185": {
+    "cats": [
+      "wardrobe",
+      "shelf",
+      "lamp"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.2996,
+      0.1833,
+      0.1376,
+      0.4343,
+      0.2504
+    ],
+    "ari_mean": 0.261,
+    "ari_std": 0.1029,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "105515286_173104287": {
+    "cats": [
+      "seat",
+      "cabinet",
+      "picture"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.3204,
+      0.293,
+      0.4549,
+      0.459,
+      0.2827
+    ],
+    "ari_mean": 0.362,
+    "ari_std": 0.0785,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "106366353_174226695": {
+    "cats": [
+      "shelf",
+      "book_rack",
+      "lamp"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.3759,
+      0.399,
+      0.3978,
+      0.2937,
+      0.3314
+    ],
+    "ari_mean": 0.3596,
+    "ari_std": 0.041,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "106878858_174886965": {
+    "cats": [
+      "shelf",
+      "book_rack",
+      "carpet"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.5248,
+      0.4523,
+      0.4899,
+      0.4324,
+      0.4504
+    ],
+    "ari_mean": 0.47,
+    "ari_std": 0.0332,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "106878915_174887025": {
+    "cats": [
+      "book_rack",
+      "shelf",
+      "plant"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.3382,
+      0.5095,
+      0.4072,
+      0.585,
+      0.3703
+    ],
+    "ari_mean": 0.442,
+    "ari_std": 0.0918,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "106878960_174887073": {
+    "cats": [
+      "shelf",
+      "picture",
+      "mirror"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.4844,
+      0.3561,
+      0.3768,
+      0.4334,
+      0.2973
+    ],
+    "ari_mean": 0.3896,
+    "ari_std": 0.0644,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "106879005_174887124": {
+    "cats": [
+      "lamp",
+      "plant",
+      "pillow"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.2665,
+      0.313,
+      0.2954,
+      0.5465,
+      0.3557
+    ],
+    "ari_mean": 0.3554,
+    "ari_std": 0.0998,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "106879044_174887172": {
+    "cats": [
+      "shelf",
+      "book_rack",
+      "cabinet"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.5456,
+      0.5348,
+      0.7459,
+      0.7452,
+      0.3387
+    ],
+    "ari_mean": 0.582,
+    "ari_std": 0.1525,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "106879080_174887211": {
+    "cats": [
+      "shelf",
+      "cabinet",
+      "lamp"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.4322,
+      0.4071,
+      0.6557,
+      0.4932,
+      0.4135
+    ],
+    "ari_mean": 0.4803,
+    "ari_std": 0.0928,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "107734080_175999881": {
+    "cats": [
+      "shelf",
+      "lamp",
+      "seat"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.3717,
+      0.4958,
+      0.5333,
+      0.6029,
+      0.4316
+    ],
+    "ari_mean": 0.4871,
+    "ari_std": 0.08,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "107734158_175999998": {
+    "cats": [
+      "bush",
+      "shelf",
+      "beam"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.2222,
+      0.2112,
+      0.2604,
+      0.1857,
+      0.2402
+    ],
+    "ari_mean": 0.2239,
+    "ari_std": 0.0254,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "107734176_176000019": {
+    "cats": [
+      "clothes_hanger",
+      "pillow",
+      "seat"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.4323,
+      0.6278,
+      0.2965,
+      0.4502,
+      0.3289
+    ],
+    "ari_mean": 0.4271,
+    "ari_std": 0.1162,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "108294465_176709960": {
+    "cats": [
+      "clothes_hanger",
+      "shelf",
+      "basket"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.44,
+      0.3138,
+      0.4876,
+      0.0442,
+      -0.0474
+    ],
+    "ari_mean": 0.2476,
+    "ari_std": 0.2133,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "108294624_176710203": {
+    "cats": [
+      "book_rack",
+      "table",
+      "lamp"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.5126,
+      0.5228,
+      0.4025,
+      0.6064,
+      0.5018
+    ],
+    "ari_mean": 0.5092,
+    "ari_std": 0.0649,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "108294816_176710461": {
+    "cats": [
+      "vase",
+      "decoration",
+      "picture"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.5032,
+      0.5113,
+      0.5456,
+      0.5049,
+      0.4687
+    ],
+    "ari_mean": 0.5067,
+    "ari_std": 0.0245,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "108736611_177263226": {
+    "cats": [
+      "lamp",
+      "tray",
+      "electric_outlet"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.3326,
+      0.4418,
+      0.4569,
+      0.3495,
+      0.3835
+    ],
+    "ari_mean": 0.3929,
+    "ari_std": 0.0492,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "108736722_177263382": {
+    "cats": [
+      "shelf",
+      "clothes_hanger",
+      "cabinet"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.4769,
+      0.5487,
+      0.6061,
+      0.4657,
+      0.4369
+    ],
+    "ari_mean": 0.5069,
+    "ari_std": 0.0618,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  },
+  "108736884_177263634": {
+    "cats": [
+      "seat",
+      "cabinet",
+      "carpet"
+    ],
+    "seeds": 5,
+    "aris": [
+      0.3533,
+      0.4885,
+      0.6016,
+      0.5026,
+      0.4069
+    ],
+    "ari_mean": 0.4706,
+    "ari_std": 0.0852,
+    "perturb_sigma": 0.3031,
+    "bottleneck": false
+  }
+}
